@@ -68,7 +68,7 @@ Halaman register digunakan untuk membuat akun baru agar pengguna dapat mengakses
 ### 3. Halaman Home
 Halaman utama menampilkan daftar catatan diary milik pengguna yang telah login.
 
-![Home](screenshots/home.jpeg)
+![Home](screenshots/homee.jpeg)
 
 ### 4. Halaman Create Diary
 Pengguna dapat membuat catatan baru dengan mengisi judul, tanggal, isi diary, dan mood.
